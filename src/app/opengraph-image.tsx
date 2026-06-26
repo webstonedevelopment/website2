@@ -27,7 +27,7 @@ export default function OpengraphImage() {
             width: 640,
             height: 640,
             borderRadius: 999,
-            background: "rgba(245,181,68,0.18)",
+            background: "rgba(77,124,255,0.2)",
             filter: "blur(120px)",
           }}
         />
@@ -44,7 +44,7 @@ export default function OpengraphImage() {
             }}
           >
             <div
-              style={{ width: 13, height: 13, borderRadius: 4, background: "#f5b544" }}
+              style={{ width: 13, height: 13, borderRadius: 4, background: "#4d7cff" }}
             />
           </div>
           <div style={{ color: "#f4f3ef", fontSize: 30, fontWeight: 600 }}>
@@ -67,7 +67,7 @@ export default function OpengraphImage() {
             }}
           >
             <span>You never have to see a</span>
-            <span style={{ color: "#f5b544" }}>dashboard.</span>
+            <span style={{ color: "#4d7cff" }}>dashboard.</span>
           </div>
           <div
             style={{

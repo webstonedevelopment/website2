@@ -32,7 +32,7 @@ export function Logo({
           strokeOpacity="0.45"
           strokeWidth="1.5"
         />
-        <rect x="6.5" y="6.5" width="9" height="9" rx="2.5" fill="#f5b544" />
+        <rect x="6.5" y="6.5" width="9" height="9" rx="2.5" fill="#4d7cff" />
       </svg>
       {showWordmark && (
         <span className="font-display text-lg font-semibold tracking-tight">

@@ -15,7 +15,7 @@ export function PriceCard({ tier }: { tier: Tier }) {
       className={cn(
         "relative flex h-full flex-col rounded-[1.75rem] border p-8 transition-colors duration-300",
         tier.highlight
-          ? "border-accent/40 bg-card-2 shadow-[0_0_0_1px_rgba(245,181,68,0.12),0_30px_80px_-40px_rgba(245,181,68,0.35)]"
+          ? "border-accent/40 bg-card-2 shadow-[0_0_0_1px_rgba(77,124,255,0.14),0_30px_80px_-40px_rgba(77,124,255,0.4)]"
           : "border-line bg-card",
       )}
     >
