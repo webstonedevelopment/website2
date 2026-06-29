@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start a project — Webstrakt</title>
+<meta name="description" content="Tell Webstrakt about your business. A short brief is all it takes to start. A real person reads every one and comes back with a plan.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23e2613b'/%3E%3Cpath d='M7 11l3.4 10L16 13l5.6 8L25 11' stroke='%231c1209' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,700,500&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="start">
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Webstrakt home">
+      <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#e2613b"/><path d="M7 11l3.4 10L16 13l5.6 8L25 11" stroke="#1c1209" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Webstrakt
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="services.html">Services</a>
+      <a href="work.html">Work</a>
+      <a href="pricing.html">Pricing</a>
+    </nav>
+    <div class="nav-right">
+      <a class="btn btn--primary" href="start.html" aria-current="page"><span>Start a project</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><i class="ph ph-list"></i></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="services.html">Services</a>
+  <a href="work.html">Work</a>
+  <a href="pricing.html">Pricing</a>
+  <a class="btn btn--primary btn--block" href="start.html"><span>Start a project</span></a>
+</div>
+
+<main>
+  <section class="section">
+    <div class="wrap start-layout">
+      <!-- aside -->
+      <div class="start-aside">
+        <p class="crumbs"><a href="index.html">Home</a> / Start a project</p>
+        <h1 class="display">Tell us about your business.</h1>
+        <p class="body">A few minutes here saves a long first call. Tell us where you are and where you want to be, and we will come back with a clear plan and price.</p>
+        <ul class="assure">
+          <li><i class="ph ph-clock"></i><span>We reply within one business day.</span></li>
+          <li><i class="ph ph-user-circle"></i><span>A real person reads every brief, not a bot.</span></li>
+          <li><i class="ph ph-handshake"></i><span>No obligation and no hard sell.</span></li>
+          <li><i class="ph ph-lock-simple"></i><span>Your details stay private to our team.</span></li>
+        </ul>
+      </div>
+
+      <!-- form -->
+      <div class="form-card">
+        <div class="progress" id="progress">
+          <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+          <span class="progress-text" id="progressText">Step 1 of 4</span>
+        </div>
+
+        <form id="briefForm" novalidate>
+          <!-- step 1 -->
+          <div class="fstep is-active" data-step="1">
+            <h2>First, the basics.</h2>
+            <p class="step-hint">Who are we talking about?</p>
+            <div class="field">
+              <label for="business">Business name <span class="req">*</span></label>
+              <input class="input" type="text" id="business" name="business" placeholder="e.g. Verde Coffee" required>
+              <p class="field-error">Please tell us your business name.</p>
+            </div>
+            <div class="field">
+              <label for="website">Current website <span style="color:var(--faint);font-weight:400">(if you have one)</span></label>
+              <input class="input" type="text" id="website" name="website" placeholder="yourbusiness.com">
+            </div>
+            <div class="field">
+              <label for="industry">Industry</label>
+              <select class="input" id="industry" name="industry">
+                <option value="">Choose one</option>
+                <option>Restaurant or cafe</option>
+                <option>Retail or e-commerce</option>
+                <option>Health or wellness</option>
+                <option>Professional services</option>
+                <option>Trades or construction</option>
+                <option>Beauty or salon</option>
+                <option>Fitness</option>
+                <option>Real estate</option>
+                <option>Tech or startup</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="form-nav">
+              <span class="spacer"></span>
+              <button type="button" class="btn btn--primary" data-next><span>Continue</span><i class="ph ph-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- step 2 -->
+          <div class="fstep" data-step="2">
+            <h2>What do you need?</h2>
+            <p class="step-hint">Pick anything that sounds right. We will sort the details.</p>
+            <div class="choice-grid" style="margin-bottom:20px">
+              <div class="choice">
+                <input type="checkbox" id="need-web" name="needs" value="Web development">
+                <label for="need-web"><i class="ph ph-browsers c-ico"></i><span><span class="c-title">A website</span><span class="c-sub">New build or a rebuild</span></span></label>
+              </div>
+              <div class="choice">
+                <input type="checkbox" id="need-seo" name="needs" value="SEO & AI SEO">
+                <label for="need-seo"><i class="ph ph-magnifying-glass c-ico"></i><span><span class="c-title">SEO &amp; AI SEO</span><span class="c-sub">Get found on Google and AI</span></span></label>
+              </div>
+              <div class="choice">
+                <input type="checkbox" id="need-brand" name="needs" value="Brand & logo">
+                <label for="need-brand"><i class="ph ph-pen-nib c-ico"></i><span><span class="c-title">Brand &amp; logo</span><span class="c-sub">Identity and design</span></span></label>
+              </div>
+              <div class="choice">
+                <input type="checkbox" id="need-social" name="needs" value="Social media">
+                <label for="need-social"><i class="ph ph-share-network c-ico"></i><span><span class="c-title">Social media</span><span class="c-sub">Content and posting</span></span></label>
+              </div>
+              <div class="choice">
+                <input type="checkbox" id="need-unsure" name="needs" value="Not sure yet">
+                <label for="need-unsure"><i class="ph ph-compass c-ico"></i><span><span class="c-title">Not sure yet</span><span class="c-sub">Help me figure it out</span></span></label>
+              </div>
+              <div class="choice">
+                <input type="checkbox" id="need-all" name="needs" value="The full studio">
+                <label for="need-all"><i class="ph ph-stack c-ico"></i><span><span class="c-title">The full studio</span><span class="c-sub">All of it, run for me</span></span></label>
+              </div>
+            </div>
+            <div class="form-nav">
+              <button type="button" class="btn btn--ghost" data-back><i class="ph ph-arrow-left"></i><span>Back</span></button>
+              <span class="spacer"></span>
+              <button type="button" class="btn btn--primary" data-next><span>Continue</span><i class="ph ph-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- step 3 -->
+          <div class="fstep" data-step="3">
+            <h2>Scope and timing.</h2>
+            <p class="step-hint">Rough is fine. It just helps us pitch the right plan.</p>
+            <div class="row-2">
+              <div class="field">
+                <label for="budget">Budget</label>
+                <select class="input" id="budget" name="budget">
+                  <option value="">Choose a range</option>
+                  <option>Under &euro;1,500</option>
+                  <option>&euro;1,500 to &euro;3,000</option>
+                  <option>&euro;3,000 to &euro;6,000</option>
+                  <option>&euro;6,000+</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="timeline">Timeline</label>
+                <select class="input" id="timeline" name="timeline">
+                  <option value="">Choose one</option>
+                  <option>As soon as possible</option>
+                  <option>In 1 to 3 months</option>
+                  <option>In 3 to 6 months</option>
+                  <option>Just exploring</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="details">Tell us about the project</label>
+              <textarea class="textarea" id="details" name="details" placeholder="What are you trying to do? What is working, what is not, and what does good look like to you?"></textarea>
+            </div>
+            <div class="form-nav">
+              <button type="button" class="btn btn--ghost" data-back><i class="ph ph-arrow-left"></i><span>Back</span></button>
+              <span class="spacer"></span>
+              <button type="button" class="btn btn--primary" data-next><span>Continue</span><i class="ph ph-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- step 4 -->
+          <div class="fstep" data-step="4">
+            <h2>Where do we reach you?</h2>
+            <p class="step-hint">We will only use this to reply to your brief.</p>
+            <div class="row-2">
+              <div class="field">
+                <label for="name">Your name <span class="req">*</span></label>
+                <input class="input" type="text" id="name" name="name" placeholder="First and last" required>
+                <p class="field-error">Please add your name.</p>
+              </div>
+              <div class="field">
+                <label for="email">Email <span class="req">*</span></label>
+                <input class="input" type="email" id="email" name="email" placeholder="you@business.com" required>
+                <p class="field-error">Please add a valid email.</p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="phone">Phone <span style="color:var(--faint);font-weight:400">(optional)</span></label>
+              <input class="input" type="tel" id="phone" name="phone" placeholder="So we can call if it is easier">
+            </div>
+            <div class="form-nav">
+              <button type="button" class="btn btn--ghost" data-back><i class="ph ph-arrow-left"></i><span>Back</span></button>
+              <span class="spacer"></span>
+              <button type="submit" class="btn btn--primary"><span>Send brief</span><i class="ph ph-paper-plane-tilt"></i></button>
+            </div>
+          </div>
+        </form>
+
+        <!-- success -->
+        <div class="form-done" id="formDone" hidden>
+          <div class="check"><i class="ph ph-check"></i></div>
+          <h2>Brief received.</h2>
+          <p id="doneMsg">Thank you. A real person will read this and come back to you within one business day. If your email app just opened, hit send to deliver your brief.</p>
+          <a class="btn btn--ghost" href="index.html" style="margin-top:24px"><span>Back to home</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a class="brand" href="index.html" aria-label="Webstrakt home"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#e2613b"/><path d="M7 11l3.4 10L16 13l5.6 8L25 11" stroke="#1c1209" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Webstrakt</a>
+        <p class="footer-blurb">Your entire marketing department, run as one studio. Web, SEO, brand and social, handled end to end.</p>
+        <div class="socials">
+          <a href="#" aria-label="Webstrakt on Instagram"><i class="ph ph-instagram-logo"></i></a>
+          <a href="#" aria-label="Webstrakt on LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+          <a href="#" aria-label="Webstrakt on X"><i class="ph ph-x-logo"></i></a>
+          <a href="#" aria-label="Webstrakt on Dribbble"><i class="ph ph-dribbble-logo"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><p class="foot-h">Studio</p><a href="services.html">Services</a><a href="work.html">Work</a><a href="pricing.html">Pricing</a><a href="start.html">Start a project</a></div>
+      <div class="footer-col"><p class="foot-h">Services</p><a href="services.html#web">Web development</a><a href="services.html#seo">SEO &amp; AI SEO</a><a href="services.html#brand">Brand &amp; logo</a><a href="services.html#social">Social media</a></div>
+      <div class="footer-col"><p class="foot-h">Contact</p><a href="mailto:hello@webstrakt.com">hello@webstrakt.com</a><a href="start.html">Brief us</a></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; <span id="year">2026</span> Webstrakt. All rights reserved.</span><span>Built with care, not templates.</span></div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/@phosphor-icons/web"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Webstrakt — one studio for all your marketing</title>
+<meta name="description" content="Webstrakt is an all-in-one marketing studio. Web development, SEO and AI SEO, brand and logo design, and social media, designed and run by one small team. You never touch a dashboard.">
+<meta property="og:title" content="Webstrakt — one studio for all your marketing">
+<meta property="og:description" content="Web, SEO, brand and social, handled end to end by one small studio that stays with you the whole way.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23e2613b'/%3E%3Cpath d='M7 11l3.4 10L16 13l5.6 8L25 11' stroke='%231c1209' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://cdn.simpleicons.org">
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,700,500&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+
+<!-- ============ NAV (inline on every page for SEO + smooth view transitions) ============ -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Webstrakt home">
+      <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#e2613b"/><path d="M7 11l3.4 10L16 13l5.6 8L25 11" stroke="#1c1209" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Webstrakt
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="services.html">Services</a>
+      <a href="work.html">Work</a>
+      <a href="pricing.html">Pricing</a>
+    </nav>
+    <div class="nav-right">
+      <a class="btn btn--primary" href="start.html"><span>Start a project</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><i class="ph ph-list"></i></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="services.html">Services</a>
+  <a href="work.html">Work</a>
+  <a href="pricing.html">Pricing</a>
+  <a class="btn btn--primary btn--block" href="start.html"><span>Start a project</span></a>
+</div>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 class="display kinetic" data-kinetic>
+          <span class="line"><span>Your marketing,</span></span>
+          <span class="line"><span>handled <em class="accent-word" style="font-style:normal">end to end.</em></span></span>
+        </h1>
+        <p class="lead">Web, SEO, brand and social, designed and run by one small studio that stays with you the whole way.</p>
+        <div class="hero-cta">
+          <a class="btn btn--primary btn--lg" href="start.html" data-magnetic><span>Start a project</span><i class="ph ph-arrow-right"></i></a>
+          <a class="btn btn--ghost btn--lg" href="work.html"><span>See our work</span></a>
+        </div>
+      </div>
+
+      <!-- custom brand art: structure + growth (no stock photo) -->
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 420 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2613b"/><stop offset="1" stop-color="#8f4226"/></linearGradient>
+            <linearGradient id="g2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#272019"/><stop offset="1" stop-color="#201b15"/></linearGradient>
+            <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#f4efe8" opacity="0.16"/></pattern>
+          </defs>
+          <circle class="art-spin" cx="210" cy="226" r="172" stroke="#e2613b" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 14"/>
+          <rect x="96" y="120" width="232" height="232" rx="34" fill="url(#g2)" stroke="#f4efe8" stroke-opacity="0.12" transform="rotate(-8 212 236)"/>
+          <rect x="120" y="92" width="212" height="150" rx="22" fill="#17140f" stroke="#f4efe8" stroke-opacity="0.12"/>
+          <rect x="120" y="92" width="212" height="150" rx="22" fill="url(#dots)"/>
+          <g class="art-bob">
+            <rect x="150" y="178" width="192" height="122" rx="20" fill="url(#g1)"/>
+            <rect x="172" y="252" width="20" height="26" rx="5" fill="#1c1209" opacity="0.5"/>
+            <rect x="204" y="236" width="20" height="42" rx="5" fill="#1c1209" opacity="0.55"/>
+            <rect x="236" y="218" width="20" height="60" rx="5" fill="#1c1209" opacity="0.6"/>
+            <rect x="268" y="202" width="20" height="76" rx="5" fill="#1c1209" opacity="0.65"/>
+            <path class="art-draw" d="M168 252 L206 234 L240 216 L300 190" stroke="#f4efe8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="300" cy="190" r="6" fill="#f4efe8"/>
+          </g>
+          <circle class="art-bob delay" cx="112" cy="306" r="30" fill="#f4a584"/>
+          <circle class="art-bob" cx="324" cy="118" r="22" stroke="#e2613b" stroke-width="3" fill="#100e0c"/>
+          <rect class="art-bob delay" x="300" y="316" width="34" height="34" rx="9" fill="#c9b8a3" opacity="0.5"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STACK STRIP (the one marquee) ============
+       Representative of the stack Webstrakt manages for clients. Edit the logo list freely. -->
+  <section class="strip">
+    <div class="wrap">
+      <p class="strip-label">The stack we run for you, so you never log in</p>
+      <div class="marquee">
+        <div class="marquee-track">
+          <img src="https://cdn.simpleicons.org/cloudflare/b3aaa0" alt="Cloudflare" height="26">
+          <img src="https://cdn.simpleicons.org/vercel/b3aaa0" alt="Vercel" height="26">
+          <img src="https://cdn.simpleicons.org/namecheap/b3aaa0" alt="Namecheap" height="26">
+          <img src="https://cdn.simpleicons.org/wordpress/b3aaa0" alt="WordPress" height="26">
+          <img src="https://cdn.simpleicons.org/figma/b3aaa0" alt="Figma" height="26">
+          <img src="https://cdn.simpleicons.org/googleanalytics/b3aaa0" alt="Google Analytics" height="26">
+          <img src="https://cdn.simpleicons.org/mailchimp/b3aaa0" alt="Mailchimp" height="26">
+          <img src="https://cdn.simpleicons.org/googlesearchconsole/b3aaa0" alt="Google Search Console" height="26">
+          <!-- duplicate set for seamless loop -->
+          <img src="https://cdn.simpleicons.org/cloudflare/b3aaa0" alt="" height="26" aria-hidden="true">
+          <img src="https://cdn.simpleicons.org/vercel/b3aaa0" alt="" height="26" aria-hidden="true">
+          <img src="https://cdn.simpleicons.org/namecheap/b3aaa0" alt="" height="26" aria-hidden="true">
+          <img src="https://cdn.simpleicons.org/wordpress/b3aaa0" alt="" height="26" aria-hidden="true">
+          <img src="https://cdn.simpleicons.org/figma/b3aaa0" alt="" height="26" aria-hidden="true">
+          <img src="https://cdn.simpleicons.org/googleanalytics/b3aaa0" alt="" height="26" aria-hidden="true">
+          <img src="https://cdn.simpleicons.org/mailchimp/b3aaa0" alt="" height="26" aria-hidden="true">
+          <img src="https://cdn.simpleicons.org/googlesearchconsole/b3aaa0" alt="" height="26" aria-hidden="true">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES TEASER ============ -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head section-head--between reveal">
+        <div>
+          <span class="eyebrow">What we do</span>
+          <h2 class="h2">Four disciplines, run as one.</h2>
+          <p class="body">Most studios do one thing and hand off the rest. We keep web, search, brand and social under one roof, so the work pulls in the same direction.</p>
+        </div>
+        <a class="link-arrow" href="services.html">All services <i class="ph ph-arrow-right"></i></a>
+      </div>
+
+      <div class="bento">
+        <article class="tile tile--feature spotlight reveal">
+          <span class="badge">Our core craft</span>
+          <h3 class="h3">Web development</h3>
+          <p>Design, build, launch. We buy and manage the domain, set up hosting and business email, and ship a fast, solid site. You never open a control panel.</p>
+          <div class="feature-art" aria-hidden="true">
+            <svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg">
+              <rect width="640" height="280" fill="#100e0c"/>
+              <g stroke="#e2613b" stroke-opacity="0.5" stroke-width="2">
+                <line x1="120" y1="84" x2="300" y2="150"/><line x1="300" y1="150" x2="504" y2="74"/>
+                <line x1="300" y1="150" x2="468" y2="210"/><line x1="120" y1="84" x2="164" y2="208"/>
+                <line x1="164" y1="208" x2="300" y2="150"/>
+              </g>
+              <circle cx="120" cy="84" r="14" fill="#f4a584"/><circle cx="300" cy="150" r="20" fill="#e2613b"/>
+              <circle cx="504" cy="74" r="12" fill="#c9b8a3"/><circle cx="468" cy="210" r="14" fill="#f4a584"/>
+              <circle cx="164" cy="208" r="10" fill="#e2613b"/>
+            </svg>
+          </div>
+        </article>
+
+        <article class="tile tile--sm spotlight reveal">
+          <div class="tile-ico"><i class="ph ph-magnifying-glass"></i></div>
+          <h3 class="h3">SEO &amp; AI SEO</h3>
+          <p>Get found on Google and inside AI answers. Technical fixes, content and the structured data both rely on.</p>
+        </article>
+
+        <article class="tile tile--sm spotlight reveal">
+          <div class="tile-ico"><i class="ph ph-pen-nib"></i></div>
+          <h3 class="h3">Brand &amp; logo design</h3>
+          <p>An in-house design team builds your logo and visual identity, so everything looks like one brand.</p>
+        </article>
+
+        <article class="tile tile--sm spotlight reveal" style="grid-column: span 4;">
+          <div class="tile-ico"><i class="ph ph-share-network"></i></div>
+          <h3 class="h3">Social media management</h3>
+          <p>We plan, make and post the content that keeps your audience warm, in the same voice as the rest of your brand.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ APPROACH ============ -->
+  <section class="section section--alt" id="approach">
+    <div class="wrap">
+      <h2 class="statement reveal">You never see a <span class="accent-word">dashboard.</span></h2>
+      <p class="body body--lg reveal" style="margin-top:24px">That is the whole idea. We take on the parts other agencies leave to you: the domain, the hosting, the business email, the renewals, the technical setup. You get one team and plain updates, not a pile of logins.</p>
+      <div class="trio reveal">
+        <div><h3>One point of contact</h3><p>A team that knows your business, not a ticket queue. You talk to the people doing the work.</p></div>
+        <div><h3>We own the boring parts</h3><p>Domains, hosting, business email, renewals, security and backups. Bought, set up and managed for you.</p></div>
+        <div><h3>Plain language, always</h3><p>No jargon and nothing to learn. We make the calls, explain the why, and keep you in the loop.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS (scroll-driven) ============ -->
+  <section class="section" id="process">
+    <div class="wrap process">
+      <div class="process-sticky reveal">
+        <h2 class="h2">How a project<br>actually goes.</h2>
+        <p class="body" style="margin-top:18px">From the first call to the months after launch, the same small team carries it the whole way.</p>
+        <a class="btn btn--ghost" href="start.html" style="margin-top:26px"><span>Start a project</span></a>
+      </div>
+      <div class="steps" id="steps">
+        <div class="step"><div class="step-no">01</div><h3 class="h3">Discover</h3><p>We dig into your business, your customers and your goals. No templates, no assumptions.</p></div>
+        <div class="step"><div class="step-no">02</div><h3 class="h3">Design</h3><p>Logo, identity and the look of every page, shaped around how you want to be seen.</p></div>
+        <div class="step"><div class="step-no">03</div><h3 class="h3">Build</h3><p>We develop the site, wire up hosting, domains and business email, and make it fast and solid.</p></div>
+        <div class="step"><div class="step-no">04</div><h3 class="h3">Launch</h3><p>We push it live, handle the technical setup, and make sure everything simply works.</p></div>
+        <div class="step"><div class="step-no">05</div><h3 class="h3">Grow</h3><p>SEO, content and social keep it moving. We watch, adjust and report back in plain terms.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS (small focused team) ============
+       PLACEHOLDER numbers. Confirm or replace the values in data-count + the visible text. -->
+  <section class="section section--alt" id="stats">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 class="h2">A small team, fully on the hook.</h2>
+        <p class="body">We deliberately keep our list of clients short. It is the only way to give each one the attention that actually moves the needle.</p>
+      </div>
+      <div class="stats">
+        <div class="stat reveal"><div class="stat-num"><span data-count="12">12</span></div><p class="stat-label">Active clients we cap at, so your project never competes for attention.</p></div>
+        <div class="stat reveal"><div class="stat-num"><span data-count="0">0</span></div><p class="stat-label">Dashboards, control panels or logins you ever have to touch.</p></div>
+        <div class="stat reveal"><div class="stat-num"><span data-count="1">1</span></div><p class="stat-label">Dedicated team on your business, from the first call onward.</p></div>
+        <div class="stat reveal"><div class="stat-num"><span data-count="60">60</span><span class="suffix">+</span></div><p class="stat-label">Hours a month we pour into an active build. We go deep, not wide.</p></div>
+        <div class="stat reveal"><div class="stat-num"><span data-count="4">4</span></div><p class="stat-label">Disciplines under one roof: web, SEO, brand and social, run as one.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK TEASER ============
+       PLACEHOLDER projects, marked "Sample". Replace covers + copy with real client work. -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section-head section-head--between reveal">
+        <div>
+          <span class="eyebrow">Selected work</span>
+          <h2 class="h2">A look at what we ship.</h2>
+        </div>
+        <a class="link-arrow" href="work.html">All projects <i class="ph ph-arrow-right"></i></a>
+      </div>
+      <div class="work-grid">
+        <article class="work work--wide reveal" data-cover="lumen" data-sample="true">
+          <div class="work-cover"></div>
+          <div class="work-body">
+            <div class="work-meta"><span>Healthcare</span><span class="sep">/</span><span>Web + Brand</span></div>
+            <h3>Lumen Dental</h3>
+            <p class="work-result">A fresh identity and a booking-first site, built to keep the calendar full.</p>
+          </div>
+        </article>
+        <article class="work reveal" data-cover="verde" data-sample="true">
+          <div class="work-cover"></div>
+          <div class="work-body">
+            <div class="work-meta"><span>Hospitality</span><span class="sep">/</span><span>Web + Social</span></div>
+            <h3>Verde Coffee</h3>
+            <p class="work-result">A site and social feed that match the cafe's feel and bring people in.</p>
+          </div>
+        </article>
+        <article class="work reveal" data-cover="atlas" data-sample="true">
+          <div class="work-cover"></div>
+          <div class="work-body">
+            <div class="work-meta"><span>Professional services</span><span class="sep">/</span><span>Web + SEO</span></div>
+            <h3>Atlas Legal</h3>
+            <p class="work-result">A clear, trustworthy site that ranks for the work they want more of.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICING TEASER ============
+       PLACEHOLDER prices. Confirm currency + amounts. Full breakdown lives on pricing.html. -->
+  <section class="section section--alt" id="pricing">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Pricing</span>
+        <h2 class="h2">Simple, honest pricing.</h2>
+        <p class="body">Every engagement is shaped around your business, so think of these as starting points. We agree on scope and a flat price before any work begins. No surprise invoices.</p>
+      </div>
+      <div class="pricing">
+        <div class="plan reveal">
+          <div class="plan-name">Launch</div>
+          <div class="plan-for">A complete site, live and managed.</div>
+          <div class="plan-price"><span class="amt">€1,490</span><span class="per">from, one time</span></div>
+          <ul class="plan-feats">
+            <li><i class="ph ph-check"></i> Design, build and launch</li>
+            <li><i class="ph ph-check"></i> Domain, hosting and business email</li>
+            <li><i class="ph ph-check"></i> Logo refresh included</li>
+          </ul>
+          <a class="btn btn--ghost btn--block" href="pricing.html"><span>See what's included</span></a>
+        </div>
+        <div class="plan plan--featured reveal">
+          <span class="plan-flag">Most popular</span>
+          <div class="plan-name">Studio</div>
+          <div class="plan-for">Your marketing, run every month.</div>
+          <div class="plan-price"><span class="amt">€690</span><span class="per">from / month</span></div>
+          <ul class="plan-feats">
+            <li><i class="ph ph-check"></i> Everything in Launch</li>
+            <li><i class="ph ph-check"></i> Ongoing SEO and AI SEO</li>
+            <li><i class="ph ph-check"></i> Social content and posting</li>
+          </ul>
+          <a class="btn btn--primary btn--block" href="pricing.html"><span>See what's included</span></a>
+        </div>
+        <div class="plan reveal">
+          <div class="plan-name">Scale</div>
+          <div class="plan-for">For bigger goals and teams.</div>
+          <div class="plan-price"><span class="amt">Custom</span></div>
+          <ul class="plan-feats">
+            <li><i class="ph ph-check"></i> Multi-site and campaigns</li>
+            <li><i class="ph ph-check"></i> Priority team and reporting</li>
+            <li><i class="ph ph-check"></i> Built around your roadmap</li>
+          </ul>
+          <a class="btn btn--ghost btn--block" href="pricing.html"><span>Talk to us</span></a>
+        </div>
+      </div>
+      <p class="pricing-note">Not sure which fits? <a href="start.html">Tell us about your business</a> and we will point you to the right one.</p>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section cta-band">
+    <div class="wrap">
+      <div class="cta-inner reveal">
+        <h2>Tell us about your business.</h2>
+        <p>One short brief is all it takes to start. We will read it, think about it, and come back with a plan.</p>
+        <a class="btn btn--lg" href="start.html" data-magnetic><span>Start a project</span><i class="ph ph-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a class="brand" href="index.html" aria-label="Webstrakt home">
+          <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#e2613b"/><path d="M7 11l3.4 10L16 13l5.6 8L25 11" stroke="#1c1209" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Webstrakt
+        </a>
+        <p class="footer-blurb">Your entire marketing department, run as one studio. Web, SEO, brand and social, handled end to end.</p>
+        <div class="socials">
+          <a href="#" aria-label="Webstrakt on Instagram"><i class="ph ph-instagram-logo"></i></a>
+          <a href="#" aria-label="Webstrakt on LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+          <a href="#" aria-label="Webstrakt on X"><i class="ph ph-x-logo"></i></a>
+          <a href="#" aria-label="Webstrakt on Dribbble"><i class="ph ph-dribbble-logo"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <p class="foot-h">Studio</p>
+        <a href="services.html">Services</a>
+        <a href="work.html">Work</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="start.html">Start a project</a>
+      </div>
+      <div class="footer-col">
+        <p class="foot-h">Services</p>
+        <a href="services.html#web">Web development</a>
+        <a href="services.html#seo">SEO &amp; AI SEO</a>
+        <a href="services.html#brand">Brand &amp; logo</a>
+        <a href="services.html#social">Social media</a>
+      </div>
+      <div class="footer-col">
+        <p class="foot-h">Contact</p>
+        <a href="mailto:hello@webstrakt.com">hello@webstrakt.com</a>
+        <a href="start.html">Brief us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> Webstrakt. All rights reserved.</span>
+      <span>Built with care, not templates.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/@phosphor-icons/web"></script>
+<script src="app.js"></script>
+</body>
+</html>
